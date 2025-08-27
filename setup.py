@@ -47,7 +47,9 @@ setup(
     extras_require={
         "langchain": ["langchain-core", "langchain-anthropic"],
         "crewai": ["crewai", "langchain-anthropic"],
-        "all": ["langchain-core", "langchain-anthropic", "crewai"]
+        "all": ["langchain-core", "langchain-anthropic", "crewai"],
+        "phala": [],
+        "test": ["pytest>=8.2"]
     },
     entry_points={
         "console_scripts": [
